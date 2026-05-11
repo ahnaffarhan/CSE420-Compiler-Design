@@ -1,0 +1,10 @@
+lex_analyzer.l file:
+
+In this file in the regular definitions part, we have completed the regular expressions for id, float and integers.
+Moreover, we have also done the regular expressions for whitespace and newline.
+
+Other than that, we have written the rules of the Token name and attribute values for all the keywords, Constants, Operators and punctuators, White Space and New Lines mentioned in the pdf and placed them serially so that no errors occur. For example - placing id after the keywords.
+
+yacc file:
+
+This file is yet to complete. 
